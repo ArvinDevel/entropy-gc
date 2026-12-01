@@ -2,7 +2,7 @@
 
 ## 1.0.0 (2026-12-01)
 
-首个公开版本。
+首个公开版本。仓库：https://github.com/ArvinDevel/entropy-gc
 
 - 新增 `doctor / scan / plan / apply / verify / restore / report` 七个命令
 - 跨生态发现 WorkBuddy / Claude Code / Codex session；支持 `--root` 自定义目录

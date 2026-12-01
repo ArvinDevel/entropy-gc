@@ -1,0 +1,21 @@
+{
+  "name": "entropy-gc",
+  "version": "1.0.0",
+  "description": "Session garbage collection, verifiable snapshots and an entropy ledger for AI coding agents (WorkBuddy, Claude Code, Codex).",
+  "author": {
+    "name": "ArvinDevel"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/ArvinDevel/entropy-gc",
+  "keywords": [
+    "context-engineering",
+    "memory",
+    "session",
+    "garbage-collection",
+    "snapshot",
+    "agent"
+  ],
+  "skills": [
+    "./skills/entropy-gc"
+  ]
+}

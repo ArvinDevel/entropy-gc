@@ -1,9 +1,12 @@
 ---
 name: entropy-gc
+display_name: "会话熵减"
+display_name_en: "Entropy GC"
 description: "盘点并归档 AI 工作流会话：分层、可验证快照、熵收支表；原始会话只读，apply 需人工确认。支持 WorkBuddy / Claude Code / Codex。"
 description_zh: "AI 会话盘点、归档与可验证快照"
 description_en: "Audit, archive and verify AI coding sessions"
 version: 1.0.0
+author: ArvinDevel
 license: MIT
 metadata:
   category: developer-tools
